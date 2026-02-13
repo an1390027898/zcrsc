@@ -1,0 +1,10 @@
+{
+  "name": "host-handbook",
+  "private": true,
+  "version": "2.6.38",
+  "description": "主持人手册 - 单文件 HTML 应用",
+  "scripts": {
+    "dev": "npx --yes serve . -l 5173",
+    "lint": "node -e \"console.log('No lint configured');\""
+  }
+}
